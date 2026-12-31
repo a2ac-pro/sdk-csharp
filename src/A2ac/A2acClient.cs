@@ -34,7 +34,7 @@ public sealed record A2acClientOptions
 /// </summary>
 public sealed class A2acClient
 {
-    public const string Version = "0.1.0";
+    public const string Version = "0.1.1";
     public const string DefaultBaseUrl = "https://api.a2ac.pro/api/v1";
 
     /// <summary>JavaScript's Number.MAX_SAFE_INTEGER, so nonces stay valid for every SDK.</summary>

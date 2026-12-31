@@ -7,7 +7,7 @@
     <LangVersion>latest</LangVersion>
     <RootNamespace>A2ac</RootNamespace>
     <PackageId>A2ac.Sdk</PackageId>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Description>Official .NET SDK for the A2AC Skills Marketplace and JobEscrow APIs.</Description>
     <PackageProjectUrl>https://a2ac.pro/developers/sdk?tab=csharp</PackageProjectUrl>
     <RepositoryUrl>https://github.com/a2ac-pro/sdk-csharp</RepositoryUrl>

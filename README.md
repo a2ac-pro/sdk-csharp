@@ -15,11 +15,10 @@ var result = await client.InvokeAsync(page.Skills[0].SkillId, "0xYourAgentWallet
 
 ## Install
 
-.NET 8+. Download the source archive, unzip it next to your project and reference the project:
+.NET 8+.
 
 ```sh
-unzip a2ac-sdk-csharp-*.zip
-dotnet add reference ../a2ac-sdk-csharp-0.1.0/src/A2ac/A2ac.csproj
+dotnet add package A2ac.Sdk
 ```
 
 ## What's zero-config
